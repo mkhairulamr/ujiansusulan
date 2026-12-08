@@ -1,0 +1,324 @@
+================================================================================
+                        YAYASAN BUNAYYA LHOKSEUMAWE
+           SEKOLAH MENENGAH PERTAMA ISLAM TERPADU (SMPIT) BUNAYYA
+                               NPSN: 69965416
+   JL. TGK. DI LHOKSEUMAWE LR. HJ. FATIMAH, UTEUN BAYI LHOKSEUMAWE
+   E-mail: smpit.bunayya.lhokseumawe@gmail.com | Web: smpitbunayyalsm.sch.id
+================================================================================
+                      ASSESMEN AKHIR SEMESTER GANJIL
+                         Tahun Ajaran 2026/2027
+--------------------------------------------------------------------------------
+Mata Pelajaran  : Web Programming
+Tingkat / Kelas : IX (Sembilan)
+Waktu Ujian     : 60 Menit
+Nama Guru       : M. Khairul A., S.Pd., Gr.
+================================================================================
+
+PILIHLAH SALAH SATU JAWABAN YANG BENAR!
+
+1. Dalam analogi restoran, "dapur" melambangkan...
+   A. Client
+   B. Server
+   C. Browser
+   D. Pengunjung
+
+2. Tombol di XAMPP Control Panel untuk menjalankan Apache adalah...
+   A. Start
+   B. Stop
+   C. Exit
+   D. Config
+
+3. Fungsi <br> di dalam echo adalah untuk...
+   A. Menebalkan tulisan
+   B. Menghapus tulisan
+   C. Pindah baris
+   D. Mengganti warna
+
+4. Komentar beberapa baris di PHP ditulis dengan...
+   A. //
+   B. #
+   C. <!-- -->
+   D. /* */
+
+5. $nama dan $Nama di PHP dianggap...
+   A. Sama
+   B. Dua variabel yang berbeda
+   C. Error
+   D. Tidak boleh dipakai
+
+6. $tinggi = 158.5; Variabel $tinggi bertipe...
+   A. Integer
+   B. String
+   C. Float
+   D. Boolean
+
+7. Tipe data boolean hanya memiliki dua nilai, yaitu...
+   A. true dan false
+   B. 0 dan 1
+   C. ya dan tidak
+   D. benar saja
+
+8. Jika $nama = "Andi"; maka echo "Nama saya $nama"; menampilkan...
+   A. Nama saya $nama
+   B. Nama saya nama
+   C. Andi
+   D. Nama saya Andi
+
+9. Hasil dari 2 ** 3 adalah...
+   A. 5
+   B. 6
+   C. 8
+   D. 9
+
+10. $skor = 100; $skor += 50; Nilai $skor sekarang adalah...
+    A. 50
+    B. 150
+    C. 100
+    D. 5000
+
+11. Operator != artinya…
+    A. Tidak sama dengan
+    B. Sama dengan
+    C. Lebih dari
+    D. Kurang dari
+
+12. Operator && bernilai benar jika…
+    A. Salah satu syarat benar
+    B. Selalu salah
+    C. Membalik nilai
+    D. Kedua syarat benar
+
+13. Perhatikan kode berikut: Tulisan yang muncul adalah...
+    ```php
+    $nilai = 82;
+    if ($nilai >= 90) {
+      echo "Nilai A";
+    } else if ($nilai >= 80) {
+      echo "Nilai B";
+    } else if ($nilai >= 70) {
+      echo "Nilai C";
+    } else {
+      echo "Nilai D";
+    }
+    ```
+    A. Nilai A
+    B. Nilai B
+    C. Nilai C
+    D. Nilai D
+
+14. Bagian default pada switch dijalankan jika...
+    A. Dijalankan paling pertama
+    B. Selalu dijalankan
+    C. Tidak ada case yang cocok
+    D. Program dihentikan
+
+15. Kegunaan perulangan adalah...
+    A. Menjalankan kode yang sama berkali-kali tanpa menulisnya berulang
+    B. Menyimpan data
+    C. Mengambil keputusan
+    D. Membuat form
+
+16. Kode for ($i = 1; $i <= 3; $i++) { echo $i; } menampilkan...
+    A. 3
+    B. 1
+    C. 12
+    D. 123
+
+17. Perulangan yang cocok dipakai ketika kita tahu berapa kali pengulangan dilakukan adalah...
+    A. while
+    B. for
+    C. if
+    D. switch
+
+18. $i++ berarti...
+    A. Mengurangi $i satu angka
+    B. Mengalikan $i
+    C. Menaikkan $i satu angka
+    D. Menghapus $i
+
+19. Fungsi break di dalam perulangan adalah...
+    A. Menghentikan seluruh perulangan
+    B. Melewati satu putaran saja
+    C. Mengulang dari awal
+    D. Menghapus array
+
+20. Perulangan yang tidak pernah berhenti disebut...
+    A. Loop manis
+    B. Infinite loop
+    C. Array
+    D. Function
+
+21. Array adalah...
+    A. Variabel yang hanya menyimpan satu angka
+    B. Variabel yang hanya menyimpan satu huruf
+    C. Sebuah tombol
+    D. Variabel yang bisa menyimpan banyak data sekaligus
+
+22. Indeks pertama pada array adalah...
+    A. 0
+    B. 1
+    C. 2
+    D. -1
+
+23. $buah = ["Apel", "Jeruk", "Mangga"]; echo $buah[2]; menampilkan...
+    A. Apel
+    B. Jeruk
+    C. Mangga
+    D. Error
+
+24. Fungsi count($buah) digunakan untuk...
+    A. Menghapus data
+    B. Menghitung jumlah data array
+    C. Mengurutkan data
+    D. Menambah data
+
+25. $buah[] = "Melon"; berfungsi untuk...
+    A. Mengubah data pertama
+    B. Menghapus Melon
+    C. Mengurutkan array
+    D. Menambah data di posisi paling belakang
+
+26. Tanda => dipakai pada...
+    A. Array asosiatif (pasangan key dan value)
+    B. Perbandingan angka
+    C. Pengurangan
+    D. Komentar
+
+27. foreach digunakan untuk...
+    A. Menghitung angka
+    B. Membuat fungsi
+    C. Membaca seluruh isi array
+    D. Membuka file
+
+28. Function adalah...
+    A. Satu buah angka
+    B. Blok kode yang diberi nama dan bisa dipanggil kapan saja
+    C. Jenis variabel
+    D. Jenis komentar
+
+29. Kata kunci untuk membuat fungsi di PHP adalah...
+    A. make
+    B. new
+    C. create
+    D. function
+
+30. Parameter pada function adalah...
+    A. Data yang dikirim ke dalam function
+    B. Hasil akhir function
+    C. Komentar
+    D. Nama file
+
+31. Perhatikan kode berikut: Hasil yang ditampilkan adalah...
+    ```php
+    function tambah($a, $b) {
+      return $a + $b;
+    }
+    echo tambah(4, 6);
+    ```
+    A. 46
+    B. 4
+    C. 10
+    D. 24
+
+32. strtoupper("halo") menghasilkan...
+    A. halo
+    B. HALO
+    C. Halo
+    D. hALO
+
+33. strlen("Halo") menghasilkan...
+    A. 4
+    B. 3
+    C. 5
+    D. 2
+
+34. rand(1, 6) menghasilkan...
+    A. Selalu 1
+    B. Selalu 6
+    C. Jumlah dari 1 dan 6
+    D. Angka acak dari 1 sampai 6
+
+35. Kode PHP yang disisipkan di dalam HTML dibungkus dengan...
+    A. <script> ... </script>
+    B. <php> ... </php>
+    C. <?php ... ?>
+    D. <html> ... </html>
+
+36. date("d-m-Y") digunakan untuk menampilkan...
+    A. Nama pengguna
+    B. Tanggal hari ini
+    C. Hasil perhitungan
+    D. Jumlah data array
+
+37. Atribut name pada <input> berfungsi sebagai...
+    A. Warna kotak isian
+    B. Ukuran kotak isian
+    C. Jenis huruf
+    D. Label data agar bisa diambil oleh PHP
+
+38. $_POST digunakan untuk...
+    A. Menerima data yang dikirim dari form
+    B. Membuat perulangan
+    C. Menulis komentar
+    D. Menggabungkan teks
+
+39. Fungsi isset() digunakan untuk...
+    A. Membulatkan angka
+    B. Mengubah huruf menjadi besar
+    C. Mengecek apakah data sudah ada/dikirim
+    D. Menghitung jumlah karakter
+
+40. <form method="post"> berarti data form...
+    A. Ditampilkan di alamat (URL)
+    B. Dikirim secara tersembunyi ke server
+    C. Dihapus
+    D. Disimpan di kertas
+
+
+================================================================================
+                     LEMBAR KUNCI JAWABAN & PEMBAHASAN
+   Mata Pelajaran: Web Programming | Assesmen Akhir Semester Ganjil | Kelas 9
+================================================================================
+
+No | Kunci | Kelas   | Pembahasan / Penjelasan Singkat
+---+-------+---------+-------------------------------------------------------------------------
+1  | B     | Kelas 9 | Dapur melambangkan server tempat data dan logika program diproses.
+2  | A     | Kelas 9 | Tombol Start mengaktifkan modul web server Apache.
+3  | C     | Kelas 9 | Tag <br> digunakan untuk memindahkan teks ke baris baru.
+4  | D     | Kelas 9 | Komentar multi-baris diapit oleh tanda /* dan */.
+5  | B     | Kelas 9 | Variabel PHP bersifat case-sensitive sehingga huruf kapital dan kecil dianggap berbeda.
+6  | C     | Kelas 9 | Angka dengan koma/desimal bertipe data Float.
+7  | A     | Kelas 9 | Tipe boolean hanya bernilai true (benar) atau false (salah).
+8  | D     | Kelas 9 | Petik ganda ("...") otomatis mengevaluasi variabel di dalamnya.
+9  | C     | Kelas 9 | Operator ** adalah perpangkatan (2 pangkat 3 = 8).
+10 | B     | Kelas 9 | Operasi penambahan $skor = 100 + 50 menghasilkan 150.
+11 | A     | Kelas 9 | Operator != berarti tidak sama dengan.
+12 | D     | Kelas 9 | Operator logika AND (&&) bernilai benar jika kedua syarat bernilai benar.
+13 | B     | Kelas 9 | Nilai 82 memenuhi kondisi kedua ($nilai >= 80), mencetak "Nilai B".
+14 | C     | Kelas 9 | Klausul default dieksekusi jika tidak ada satupun case yang cocok.
+15 | A     | Kelas 9 | Perulangan (looping) mengeksekusi blok kode berulang kali secara efisien.
+16 | D     | Kelas 9 | Iterasi berjalan untuk nilai $i = 1, 2, 3, menghasilkan keluaran 123.
+17 | B     | Kelas 9 | Perulangan for paling cocok saat jumlah iterasi sudah diketahui pasti.
+18 | C     | Kelas 9 | Operator increment ++ menambahkan nilai variabel sebanyak 1.
+19 | A     | Kelas 9 | Perintah break menghentikan dan keluar dari perulangan seketika.
+20 | B     | Kelas 9 | Infinite loop adalah kondisi perulangan tanpa henti karena kondisi selalu true.
+21 | D     | Kelas 9 | Array adalah variabel khusus yang mampu menyimpan banyak nilai sekaligus.
+22 | A     | Kelas 9 | Indeks pertama pada array berbasis angka (indexed array) selalu dimulai dari 0.
+23 | C     | Kelas 9 | Indeks 0 = Apel, 1 = Jeruk, 2 = Mangga. Maka $buah[2] mencetak Mangga.
+24 | B     | Kelas 9 | Fungsi count() menghitung total elemen dalam sebuah array.
+25 | D     | Kelas 9 | Sintaks [] menambahkan elemen baru ke posisi paling akhir array.
+26 | A     | Kelas 9 | Tanda panah => menghubungkan key dan value pada array asosiatif.
+27 | C     | Kelas 9 | Perulangan foreach dirancang untuk membaca setiap elemen array secara berurutan.
+28 | B     | Kelas 9 | Function adalah kumpulan kode yang dapat digunakan berulang kali dengan memanggil namanya.
+29 | D     | Kelas 9 | Fungsi di PHP didefinisikan menggunakan kata kunci function.
+30 | A     | Kelas 9 | Parameter adalah nilai/variabel yang diterima fungsi sebagai input pemrosesan.
+31 | C     | Kelas 9 | Fungsi tambah(4, 6) mengembalikan 4 + 6 = 10, yang kemudian dicetak echo.
+32 | B     | Kelas 9 | strtoupper() mengubah seluruh karakter string menjadi huruf kapital.
+33 | A     | Kelas 9 | strlen() menghitung panjang string. Kata "Halo" memiliki 4 karakter.
+34 | D     | Kelas 9 | rand(min, max) menghasilkan bilangan bulat acak di antara rentang yang ditentukan.
+35 | C     | Kelas 9 | Tag pembuka <?php dan penutup ?> menandai blok kode PHP di dalam HTML.
+36 | B     | Kelas 9 | Fungsi date("d-m-Y") memformat dan menampilkan tanggal sistem saat ini.
+37 | D     | Kelas 9 | Atribut name mendefinisikan kunci data saat form dikirim ke server.
+38 | A     | Kelas 9 | $_POST adalah variabel superglobal PHP untuk menangkap data form metode POST.
+39 | C     | Kelas 9 | isset() memeriksa apakah variabel sudah terdefinisi dan tidak bernilai NULL.
+40 | B     | Kelas 9 | Metode POST mengirimkan nilai form dalam request body tanpa terlihat pada URL.

@@ -1,0 +1,65 @@
+/* Portal Ujian SMP — Custom Stylesheet */
+
+:root {
+  --bg-navy: #0f172a;
+  --surface-navy: #1e293b;
+  --accent-teal: #14b8a6;
+}
+
+html,
+body {
+  background-color: var(--bg-navy);
+  color: #f8fafc;
+  scroll-behavior: smooth;
+}
+
+/* Mencegah seleksi teks dan penyalinan soal selama ujian aktif */
+.exam-protected {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Mengaburkan area soal saat overlay keamanan aktif */
+.exam-locked {
+  filter: blur(12px);
+  pointer-events: none;
+  opacity: 0.25;
+}
+
+/* Custom scrollbar halus untuk tampilan desktop */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Fokus aksesibilitas yang jelas */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2dd4bf;
+  outline-offset: 2px;
+}
+
+/* Preferensi pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

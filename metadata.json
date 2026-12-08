@@ -1,0 +1,6 @@
+{
+  "name": "Portal Ujian SMP — CBT Browser Aman",
+  "description": "Portal ujian berbasis browser tanpa database untuk siswa SMP dengan pengawasan keamanan lengkap, anti-kecurangan, dan laporan hasil tervalidasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

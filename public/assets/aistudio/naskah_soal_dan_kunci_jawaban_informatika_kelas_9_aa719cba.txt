@@ -1,0 +1,325 @@
+================================================================================
+                        YAYASAN BUNAYYA LHOKSEUMAWE
+           SEKOLAH MENENGAH PERTAMA ISLAM TERPADU (SMPIT) BUNAYYA
+                               NPSN: 69965416
+   JL. TGK. DI LHOKSEUMAWE LR. HJ. FATIMAH, UTEUN BAYI LHOKSEUMAWE
+   E-mail: smpit.bunayya.lhokseumawe@gmail.com | Web: smpitbunayyalsm.sch.id
+================================================================================
+                      ASSESMEN AKHIR SEMESTER GANJIL
+                         Tahun Ajaran 2026/2027
+--------------------------------------------------------------------------------
+Mata Pelajaran  : Informatika
+Tingkat / Kelas : IX (Sembilan)
+Waktu Ujian     : 60 Menit
+Nama Guru       : M. Khairul A., S.Pd., Gr.
+================================================================================
+
+A. PILIHLAH SALAH SATU JAWABAN YANG BENAR!
+
+1. Proses menyaring detail yang tidak penting dan fokus pada informasi yang penting disebut ...
+   A. abstraksi
+   B. dekomposisi
+   C. pengenalan pola
+   D. penyusunan algoritma
+
+2. Proses menyusun langkah-langkah yang logis dan terstruktur untuk menyelesaikan masalah disebut ...
+   A. abstraksi
+   B. dekomposisi
+   C. pengenalan pola
+   D. penyusunan algoritma
+
+3. Struktur data yang bentuknya seperti pohon terbalik dan memiliki akar disebut ...
+   A. stack
+   B. graph
+   C. tree
+   D. tabel
+
+4. Simpul yang paling atas pada struktur data tree disebut ...
+   A. leaf
+   B. root
+   C. child
+   D. ruas
+
+5. Simpul pada tree yang tidak memiliki anak (child) disebut ...
+   A. root
+   B. parent
+   C. leaf
+   D. ruas
+
+6. Data berikut yang cocok disimpan dalam struktur data tree adalah ...
+   A. jaringan pertemanan di media sosial
+   B. struktur folder di komputer
+   C. rute jalan antarkota
+   D. jalur penerbangan
+
+7. Pada struktur data graph, sesuatu yang dihubungkan (misalnya nama orang atau kota) disebut ...
+   A. ruas
+   B. simpul
+   C. akar
+   D. daun
+
+8. Pada struktur data graph, penghubung antarsimpul disebut ...
+   A. akar
+   B. simpul
+   C. ruas
+   D. leaf
+
+9. Data jalur transportasi antarkota paling tepat disimpan dalam struktur data ...
+   A. stack
+   B. folder
+   C. tabel
+   D. graph
+
+10. Langkah pertama dalam analisis data adalah ...
+    A. membuat diagram
+    B. menentukan tujuan analisis data
+    C. membersihkan data
+    D. mempublikasikan hasil
+
+11. Data yang dikumpulkan sendiri, misalnya melalui wawancara atau kuesioner, disebut data ...
+    A. primer
+    B. sekunder
+    C. acak
+    D. tunggal
+
+12. Memeriksa data agar lengkap, tidak ada kesalahan, dan tidak ganda disebut ...
+    A. mengeksplorasi data
+    B. mengumpulkan data
+    C. menyiapkan dan membersihkan data
+    D. memvisualisasikan data
+
+13. Diagram yang paling tepat untuk menunjukkan perubahan data dari waktu ke waktu (tren) adalah ...
+    A. diagram batang
+    B. diagram lingkaran
+    C. diagram pencar
+    D. diagram garis
+
+14. Diagram yang paling tepat untuk menunjukkan proporsi atau komposisi data adalah ...
+    A. diagram lingkaran
+    B. diagram garis
+    C. diagram batang
+    D. diagram pencar
+
+15. Diagram pencar digunakan untuk menunjukkan ...
+    A. perbandingan satu data saja
+    B. hubungan antara dua variabel
+    C. perubahan data setiap tahun
+    D. komposisi data
+
+16. Kode program yang ditulis satu kali lalu dapat dipakai berulang kali disebut ...
+    A. syntax
+    B. bug
+    C. reusable code
+    D. flowchart
+
+17. Komponen program yang dapat digunakan kembali lebih dari satu kali disebut ...
+    A. modul
+    B. variabel
+    C. konstanta
+    D. keluaran
+
+18. Pada Scratch, modul dibuat melalui menu ...
+    A. Looks
+    B. Sound
+    C. Events
+    D. My Blocks
+
+19. Masukan yang diterima oleh sebuah modul disebut ...
+    A. return
+    B. parameter
+    C. terminator
+    D. simpul
+
+20. Modul yang menjadi titik awal jalannya program disebut modul ...
+    A. tampil
+    B. luas
+    C. utama
+    D. linear
+
+21. Modul yang mengembalikan nilai (memiliki return statement) disebut ...
+    A. function
+    B. procedure
+    C. library
+    D. pseudocode
+
+22. Modul yang tidak mengembalikan nilai apa pun disebut ...
+    A. function
+    B. parameter
+    C. library
+    D. procedure
+
+23. Library dalam bahasa Indonesia berarti ...
+    A. perulangan
+    B. pustaka
+    C. percabangan
+    D. variabel
+
+24. Salah satu manfaat library adalah ...
+    A. membuat komputer menjadi lebih berat
+    B. menghapus kode program
+    C. kode dapat digunakan kembali tanpa ditulis ulang
+    D. menambah kesalahan program
+
+25. Blok move 10 steps pada Scratch termasuk library ...
+    A. gerakan
+    B. suara
+    C. kontrol
+    D. tampilan
+
+26. Pemrograman yang menyusun program dengan cara menyeret dan menghubungkan blok disebut pemrograman ...
+    A. tekstual
+    B. bahasa C
+    C. Python
+    D. visual blok
+
+27. Berikut yang termasuk bahasa pemrograman visual blok adalah ...
+    A. Python
+    B. Scratch
+    C. C
+    D. Excel
+
+28. Berikut yang termasuk bahasa pemrograman tekstual adalah ...
+    A. Scratch
+    B. Blockly
+    C. Python
+    D. flowchart
+
+29. Perintah untuk menampilkan teks pada bahasa Python adalah ...
+    A. print()
+    B. repeat
+    C. blockly
+    D. return
+
+30. Perintah untuk menampilkan teks pada bahasa C adalah ...
+    A. input()
+    B. print()
+    C. range()
+    D. printf()
+
+31. Perhatikan kode Python berikut. Keluaran kode tersebut adalah ...
+    ```
+    x = 5
+    y = 3
+    print(x + y)
+    ```
+    A. 2
+    B. 8
+    C. 15
+    D. 53
+
+32. Perhatikan kode Python berikut. Tulisan "Halo" akan ditampilkan sebanyak ...
+    ```
+    for i in range(3):
+        print("Halo")
+    ```
+    A. 1 kali
+    B. 2 kali
+    C. 3 kali
+    D. 4 kali
+
+33. Diagram yang menggambarkan urutan langkah atau alur proses dengan simbol-simbol disebut ...
+    A. flowchart
+    B. pseudocode
+    C. library
+    D. parameter
+
+34. Simbol terminator pada flowchart digunakan untuk menunjukkan ...
+    A. keputusan
+    B. proses
+    C. masukan
+    D. titik awal dan titik akhir
+
+35. Simbol keputusan pada flowchart digunakan untuk ...
+    A. memulai program
+    B. percabangan dengan kondisi tertentu
+    C. mengakhiri program
+    D. menghubungkan halaman
+
+36. Sebuah flowchart menghitung luas persegi dengan rumus luas = sisi × sisi. Jika sisi = 4, hasil yang dicetak adalah ...
+    A. 8
+    B. 12
+    C. 16
+    D. 20
+
+37. Pseudocode adalah ...
+    A. versi sederhana dari algoritma yang mudah dibaca manusia
+    B. program yang langsung dapat dijalankan komputer
+    C. gambar yang menggunakan simbol-simbol
+    D. kumpulan blok pada Scratch
+
+38. Kata CETAK pada pseudocode berfungsi untuk ...
+    A. membaca masukan
+    B. menghapus data
+    C. mengulang perintah
+    D. menampilkan keluaran
+
+39. Perhatikan pseudocode berikut. Jika sisi = 5, luas yang dicetak adalah ...
+    ```
+    BACA sisi
+    luas <- sisi * sisi
+    CETAK luas
+    ```
+    A. 10
+    B. 25
+    C. 20
+    D. 55
+
+40. Perhatikan pseudocode berikut. Jika r = 2, luas yang dicetak adalah ...
+    ```
+    BACA r
+    luas <- 3,14 * r * r
+    CETAK luas
+    ```
+    A. 6,28
+    B. 25,12
+    C. 12,56
+    D. 3,14
+
+
+================================================================================
+                     LEMBAR KUNCI JAWABAN & PEMBAHASAN
+   Mata Pelajaran: Informatika | Assesmen Akhir Semester Ganjil | Kelas 9 SMP
+================================================================================
+
+No | Kunci | Kelas   | Pembahasan / Penjelasan Singkat
+---+-------+---------+-------------------------------------------------------------------------
+1  | A     | Kelas 9 | Abstraksi mengeliminasi rincian teknis yang tidak esensial.
+2  | D     | Kelas 9 | Penyusunan algoritma adalah merangkai urutan langkah penyelesaian.
+3  | C     | Kelas 9 | Tree memiliki satu simpul akar (root) di bagian paling atas dengan cabang ke bawah.
+4  | B     | Kelas 9 | Simpul puncak pohon dinamakan Root (akar).
+5  | C     | Kelas 9 | Leaf adalah simpul terminal yang tidak memiliki anak.
+6  | B     | Kelas 9 | Hierarki direktori folder (folder utama, subfolder, file) merefleksikan struktur Tree.
+7  | B     | Kelas 9 | Objek pada graph disebut simpul (vertex/node).
+8  | C     | Kelas 9 | Garis relasi antarsimpul dinamakan ruas (edge).
+9  | D     | Kelas 9 | Jaringan kota dan jalan merupakan implementasi klasik Graph terhubung.
+10 | B     | Kelas 9 | Menetapkan tujuan analisis menjadi dasar penentuan metodologi dan kebutuhan data.
+11 | A     | Kelas 9 | Data primer dihimpun langsung dari sumber pertama oleh peneliti.
+12 | C     | Kelas 9 | Data cleaning (membersihkan data) mengeliminasi kekeliruan dan duplikasi.
+13 | D     | Kelas 9 | Diagram garis (line chart) efektif menunjukkan tren fluktuasi waktu.
+14 | A     | Kelas 9 | Diagram lingkaran (pie chart) menampilkan persentase porsi terhadap keutuhan data.
+15 | B     | Kelas 9 | Diagram pencar (scatter plot) menganalisis korelasi antara dua variabel kuantitatif.
+16 | C     | Kelas 9 | Reusable code (kode dapat digunakan kembali) meningkatkan modularitas program.
+17 | A     | Kelas 9 | Modul program (fungsi/prosedur) mengemas logika untuk dipanggil berulang kali.
+18 | D     | Kelas 9 | Menu 'My Blocks' di Scratch dipakai membuat blok kustom buatan sendiri.
+19 | B     | Kelas 9 | Parameter merupakan argumen input yang dilewatkan ke dalam modul.
+20 | C     | Kelas 9 | Modul utama (main module) adalah titik entri eksekusi awal.
+21 | A     | Kelas 9 | Function (fungsi) mengembalikan nilai kembali ke pemanggilnya.
+22 | D     | Kelas 9 | Procedure (prosedur) menjalankan aksi tanpa mengembalikan nilai balik.
+23 | B     | Kelas 9 | Library diterjemahkan sebagai pustaka fungsi/kode.
+24 | C     | Kelas 9 | Library mempercepat pengembangan perangkat lunak dengan menyajikan modul siap pakai.
+25 | A     | Kelas 9 | Perintah perpindahan langkah terdapat pada kategori Gerakan (Motion).
+26 | D     | Kelas 9 | Pemrograman visual blok menggunakan susunan balok grafis warna-warni.
+27 | B     | Kelas 9 | Scratch adalah aplikasi visual berbasis blok.
+28 | C     | Kelas 9 | Python merupakan bahasa pemrograman berorientasi teks baris.
+29 | A     | Kelas 9 | Fungsi bawaan print() menampilkan teks ke layar terminal di Python.
+30 | D     | Kelas 9 | Fungsi printf() berasal dari stdio.h di bahasa C.
+31 | B     | Kelas 9 | Nilai 5 + 3 menghasilkan 8.
+32 | C     | Kelas 9 | range(3) melakukan perulangan indeks 0, 1, 2 (sebanyak 3 kali).
+33 | A     | Kelas 9 | Diagram alir proses dengan simbol baku geometris disebut Flowchart.
+34 | D     | Kelas 9 | Terminator (oval lonjong) menandakan START (awal) dan STOP (akhir).
+35 | B     | Kelas 9 | Simbol belah ketupat (decision) mengevaluasi kondisi percabangan.
+36 | C     | Kelas 9 | Luas = 4 × 4 = 16.
+37 | A     | Kelas 9 | Pseudocode adalah deskripsi informal langkah algoritma dengan notasi teks deskriptif.
+38 | D     | Kelas 9 | CETAK / OUTPUT / PRINT menginstruksikan penyajian hasil ke layar.
+39 | B     | Kelas 9 | Perhitungan luas: 5 × 5 = 25.
+40 | C     | Kelas 9 | Perhitungan luas lingkaran: 3,14 × 2 × 2 = 12,56.
